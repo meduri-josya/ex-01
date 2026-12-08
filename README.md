@@ -53,10 +53,14 @@
 
 
 ## Output:
+<img width="1036" height="581" alt="Screenshot 2026-12-08 102618" src="https://github.com/user-attachments/assets/b5715919-3650-4da9-9a14-83c2f5a9243b" />
+<img width="1032" height="496" alt="Screenshot 2026-12-08 102635" src="https://github.com/user-attachments/assets/e6b47d55-6f45-4b34-9e27-f74129e10ccc" />
+<img width="1037" height="480" alt="Screenshot 2026-12-08 102654" src="https://github.com/user-attachments/assets/0cdeebfc-21e3-4758-955c-a460cdbdb6c1" />
 
 
-### Name:
-### Register Number: 
+
+### Name: Meduri Josya Sree
+### Register Number: 26009620
 
 ## RESULT:
  ### Thus the displacement & velocity analysis for the given four bar chain mechanism is simulated.
